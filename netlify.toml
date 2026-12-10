@@ -37,9 +37,17 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    # 검색엔진·AI 색인 차단 (2026-11-19)
-    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate"
+   
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "geolocation=(), camera=(), microphone=(), payment=()"
+[[headers]]
+  for = "/sign"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/sign.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
