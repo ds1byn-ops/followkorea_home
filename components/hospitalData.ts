@@ -1872,7 +1872,7 @@ export const HOSPITAL_DATA: HospDetail[] = [
     ],
     "thumb": "hthumb/yonseian.jpg"
   },
- {
+  {
     "name": {
       "kr": "더봄 퍼스널컬러 메이크업 명동",
       "en": "The Bom Personal Color & Makeup",
