@@ -23,11 +23,11 @@ const BADGE_DEFAULT = 'bg-slate-700/90';
 const badgeCls = (badge?: string) =>
   `${BADGE_COLOR[badge || ''] || BADGE_DEFAULT} backdrop-blur text-white text-[10px] font-black tracking-wider px-2.5 py-1 rounded-md uppercase shadow-sm`;
 
-// 초기 노출 11곳 — 2026-12-15 제휴 병원 목록 수정
+// 초기 노출 12곳(4×3 그리드) — 2026-12-15 제휴 병원 목록 수정
 const FEATURED: string[] = [
   '데이원의원',
   '신상성형외과', 'VC성형외과의원', '드림성형외과', '원진성형외과피부과의원', '포브의원',
-  '차이성형외과', '지우의원', '청담서클의원', '강남JS병원', '리베리의원 강남점',
+  '차이성형외과', '지우의원', '청담서클의원', '강남JS병원', '리베리의원 강남점', '닥터스피부과의원 신사본점',
 ];
 
 // 카테고리 필터 — 병원 cat 값의 부분일치로 매칭
